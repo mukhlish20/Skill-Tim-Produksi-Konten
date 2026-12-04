@@ -162,7 +162,3 @@ Repo ini tidak berafiliasi dengan, dan tidak diendorse oleh, Nalarka. Kalau kamu
 **Komponen pihak ketiga lain:** folder `generate_podcast/save-to-spotify/vendor/` hanya berisi catatan rilis (*pin*) yang merujuk ke proyek [spotify/save-to-spotify](https://github.com/spotify/save-to-spotify). Hak ciptanya milik pemiliknya masing-masing.
 
 ---
-
-## Lisensi
-
-Belum ditentukan. Sebelum repo dibuat publik, tambahkan berkas `LICENSE` dan perbarui bagian ini. Perhatikan bahwa lisensi apa pun yang kamu pilih hanya berlaku untuk bagian yang memang karyamu; kredit dan hak atas karya Nalarka tetap mengikuti ketentuan dari beliau.
